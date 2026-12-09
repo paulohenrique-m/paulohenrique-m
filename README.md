@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=170&section=header&text=Paulo%20Henrique&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Desenvolvedor%20Backend%20%26%20Full%20Stack%20%7C%20Node.js%20%C2%B7%20Python&descAlignY=58&descSize=17" width="100%" alt="Paulo Henrique, desenvolvedor Backend e Full Stack, Node.js e Python" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=170&section=header&text=Paulo%20Henrique&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Desenvolvedor%20Backend%20e%20Full%20Stack%20%7C%20Node.js%20%C2%B7%20Python&descAlignY=58&descSize=17" width="100%" alt="Paulo Henrique, desenvolvedor Backend e Full Stack, Node.js e Python" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulohenrique-m/)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paulohenriquemenezes00@gmail.com)
