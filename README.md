@@ -1,59 +1,56 @@
-# Paulo Henrique
+<div align="center">
 
-### Desenvolvedor de Software | Backend & Full Stack
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=170&section=header&text=Paulo%20Henrique&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Desenvolvedor%20Backend%20%26%20Full%20Stack%20%7C%20Node.js%20%C2%B7%20Python&descAlignY=58&descSize=17" width="100%" alt="Paulo Henrique, desenvolvedor Backend e Full Stack, Node.js e Python" />
 
-Desenvolvedor de software com experiência na construção de aplicações web, APIs e integração entre sistemas. Tenho foco no desenvolvimento backend utilizando **Node.js e Python**, com experiência adicional em **PHP** e desenvolvimento frontend com **Vue.js, Angular e TypeScript**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulohenrique-m/)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paulohenriquemenezes00@gmail.com)
 
-Atuo no desenvolvimento de APIs, integração entre microsserviços, processamento de dados e automação de processos. Tenho interesse em arquitetura de sistemas distribuídos, mensageria e construção de soluções escaláveis, eficientes e de fácil manutenção.
-
----
-
-## Competências técnicas
-
-| Categoria | Tecnologias |
-|---|---|
-| **Backend** | Node.js, Python, FastAPI, Flask, PHP |
-| **Frontend** | Vue.js, TypeScript, JavaScript, Angular |
-| **Bancos de dados** | Oracle Database, SQL |
-| **Mensageria** | RabbitMQ |
-| **Infraestrutura** | Docker, Kubernetes |
-| **Arquitetura** | Microsserviços, APIs REST, Sistemas Distribuídos |
-
----
-
-## Tecnologias
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="FastAPI" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40" alt="Flask" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="PHP" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40" alt="Vue.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="Angular" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="Kubernetes" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" alt="Oracle" />
-  <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" height="40" alt="RabbitMQ" />
 </div>
 
----
+Desenvolvo **APIs, integrações entre microsserviços e processamento assíncrono de dados**, com foco em backend usando **Node.js e Python**. Também trabalho com PHP e com frontend em Vue.js, Angular e TypeScript.
 
-## Áreas de interesse
+## 🚀 Projetos em destaque
 
-- Engenharia de software e arquitetura backend.
-- Desenvolvimento de sistemas distribuídos.
-- Microsserviços e comunicação assíncrona.
-- Processamento paralelo e mensageria.
-- Otimização de consultas e processamento de dados.
-- Escalabilidade, desempenho e confiabilidade de aplicações.
+### [Image Processor](https://github.com/paulohenrique-m/image-processor)
+Processamento assíncrono de imagens: o upload entra em uma fila, um worker redimensiona e o navegador acompanha o status em tempo real.
 
----
+- API REST e WebSocket separadas do worker, comunicando por **RabbitMQ**
+- Ambiente completo com **Docker Compose**
 
-## Contato
+`Node.js` `Express` `RabbitMQ` `Socket.io` `Sharp` `React` `TypeScript` `Docker`
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/paulohenrique-m)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulohenrique-m/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:paulohenriquemenezes00@gmail.com)
+### [DagPipe](https://github.com/paulohenrique-m/DagPipe) · em desenvolvimento
+Ferramenta para executar e medir LLMs locais, com o objetivo de evoluir para pipelines em DAG com avaliação automática.
+
+- Fase atual: cliente Ollama, configuração e execução de tarefas com erros tipados e testes
+- Próximas fases: decomposição de tarefas, LangGraph e LLM-as-Judge
+
+`Python` `Ollama` `LangChain` `pytest` `Poetry`
+
+## 🛠️ Stack
+
+**Backend**<br/>
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-3E4349?style=flat-square&logo=flask&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+
+**Dados e mensageria**<br/>
+![Oracle](https://img.shields.io/badge/Oracle_Database-C74634?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+
+**Infraestrutura**<br/>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+
+**Frontend**<br/>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+
+## 🧭 Interesses
+
+Sistemas distribuídos · Mensageria · Otimização de consultas · Escalabilidade e confiabilidade
